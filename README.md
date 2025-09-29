@@ -25,8 +25,7 @@ This Project uses all standard practices like JWT, bcrypt, access tokens, refres
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/kirtanmandaviya/VIDTUBE.git
-cd VIDTUBE
+git clone https://github.com/kirtanmandaviya/Youtube_Clone_Backend.git
 ```
 
 ### 2. install dependencies:
